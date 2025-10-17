@@ -1,0 +1,5 @@
+{
+  "name": "Asistente de Estilo Personal",
+  "description": "Una aplicación de estilista personal impulsada por IA que te ayuda a crear los atuendos perfectos con la ropa que ya tienes. Sube fotos de tus prendas, elige una ocasión y recibe recomendaciones de atuendos, justificaciones de estilo y sugerencias para complementar tu guardarropa.",
+  "requestFramePermissions": []
+}
